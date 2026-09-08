@@ -1,6 +1,6 @@
 # The Western Harlot
 
-Static site for [snugglepilot.github.io/westernharlot](https://snugglepilot.github.io/westernharlot/) — a 2024 Subaru Crosstrek Wilderness built for Cascadia's forest service roads.
+Static site for [westernharlot.com](https://westernharlot.com/) — a 2024 Subaru Crosstrek Wilderness built for Cascadia's forest service roads.
 
 Built with Jekyll, which GitHub Pages runs automatically on every push to `main`. All content lives in plain markdown/YAML files — edit, commit, push, and the site regenerates. No web editor needed.
 
