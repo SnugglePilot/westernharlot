@@ -13,4 +13,4 @@ link: "#"
 order: 1
 ---
 
-The stock open diff sends power to the wheel with least traction. The TORQ mechanically locks both rear wheels — no wiring, nothing electronic to fail, and it keeps working over 40km/h so you never lose momentum.
+The stock open diff sends power to the wheel with least traction. The TORQ mechanically locks both rear wheels — no wiring, nothing electronic to fail, and unlike XMode it keeps working over 40km/h. This helps with low key rock crawling without needing pure momentum to move forward.

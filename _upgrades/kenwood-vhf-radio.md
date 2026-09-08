@@ -12,4 +12,4 @@ link: "#"
 order: 12
 ---
 
-Programmed and registered by the book for safety comms on logging roads. Mounts cleanly in the center console with clearance to spare, antenna on a Tacoma fender bracket.
+Licensed, programmed, and registered for safety comms on logging roads. Mounts cleanly in the center console with clearance to spare, antenna on a Tacoma fender bracket.

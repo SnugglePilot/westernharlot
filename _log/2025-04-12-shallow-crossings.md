@@ -8,4 +8,4 @@ style: full
 position: "center 55%"
 ---
 
-Nothing deep — just enough to keep it honest. The skid plates and sealed underbody mean a wet crossing is a photo op, not a heart attack.
+One of the first trips out, before any of the modifications. I found myself a raging river (pictured) and plowed through it.

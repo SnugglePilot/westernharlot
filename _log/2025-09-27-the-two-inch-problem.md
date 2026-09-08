@@ -8,4 +8,4 @@ style: split-reversed
 position: "center"
 ---
 
-The NashFabco low-profile rack shaves 2″ (51 mm) off stock height — the difference between clearing the condo garage gate and not. Spare, MaxTrax, side MOLLE, and the ladder all live up top now.
+The stock roof rails, plus additional aftermarket rails, plus whatever gear I throw on the roof (like a spare tire) is all too much to fit into my condo garage. Getting the NashFabCo low-profile roof rack saves me the few inches I need to squeeze under. The ladder at the back helps roll the spare off the roof without breaking the back window.

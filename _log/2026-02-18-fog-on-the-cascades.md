@@ -8,4 +8,4 @@ style: full
 position: "center 60%"
 ---
 
-Two hours up a logging spur, the cloud never lifted. Antenna up, radio on, nobody else for miles — exactly the point.
+Drove up a foggy ridge when first trying things out.

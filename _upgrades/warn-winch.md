@@ -13,4 +13,4 @@ link: "#"
 order: 9
 ---
 
-Transforms what terrain you can responsibly attempt solo. Sized to fit behind the grille and to reward good rigging (double-line pulls) over brute force — stuck with no second vehicle, this gets you out under your own power.
+Sized to fit behind the grille and to reward good rigging (double-line pulls) over brute force. This winch was meant for side-by-sides and will burn out if not used sparingly, but it's there for tricky situations.

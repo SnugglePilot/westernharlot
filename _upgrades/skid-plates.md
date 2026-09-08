@@ -13,4 +13,4 @@ link: "#"
 order: 5
 ---
 
-Three plates over the engine/oil pan, transmission, and rear diff — the three most expensive things to break under the car. On rocky BC FSRs one bad strike to a bare oil pan ends the trip. Oil-access hole means changes don’t need the plate dropped.
+Three plates over the engine/oil pan, transmission, and rear diff — the three most expensive things to break under the car. Added oil access hole for the Fumoto valve.

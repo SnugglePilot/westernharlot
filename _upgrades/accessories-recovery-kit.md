@@ -13,4 +13,4 @@ link: "#"
 order: 13
 ---
 
-Front Runner Strapchits, Fumoto oil drain valve, MaxTrax MkII pair, Rotopax locking mount + fresh water, Wolfbox G900 TriPro dashcam w/ bumper camera, Accentrek vinyl, and OEM door guards, footwell lighting, LEDs & rain guards.
+Fumoto oil drain valve, MaxTrax MkII pair, Rotopax locking mount + fresh water tank, Wolfbox G900 TriPro dashcam w/ bumper camera, Accentrek vinyl, and OEM door guards, footwell lighting, LEDs & rain guards.

@@ -8,4 +8,4 @@ style: split
 position: "center 30%"
 ---
 
-Condo rules say no wrenching at home — so the driveway is a trailhead now. Jack stands, a rattle gun, and a “NO OFF-ROADING” sign for moral support. Self-recovery starts with knowing your own car.
+I was going too fast and hit a log hiding in the overgrowth - and bent a tierod. This was the most stressed out I've been in a very long time! Our travel group was rescued by a kind friend, an trail repairs were handled by a local company the next day. You can be sure I researched the heck out of this problem and now own a bunch of tools to do it myself next time.

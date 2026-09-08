@@ -8,4 +8,4 @@ style: full
 position: "center 55%"
 ---
 
-The kind of grey, dripping morning the Pacific Northwest does best. Pavement runs out, the moss takes over, and the Harlot just keeps going.
+The kind of grey, dripping morning the Pacific Northwest does best.

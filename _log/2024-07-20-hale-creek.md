@@ -8,4 +8,4 @@ style: full
 position: "center 45%"
 ---
 
-The benchmark newbie 4×4 trail — cleared in about 20 minutes. The TORQ locker earned its keep on the off-camber ledges, and the sliders took one clean strike without a flinch.
+Hale Creek is a benchmark newbie 4×4 trail maintained by the 4WD Association of BC. It's a lot of fun, but requires planning good lines and keeping the clearance clean. I had my friends spotting for me which made things move much faster. Took our time going down - took about an hour - but made it back up in 20 minutes!
