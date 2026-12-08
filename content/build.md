@@ -1,4 +1,6 @@
-I'd been exploring our forestry roads in a track-ready JCW Mini, and the 4″ (102 mm) of clearance wasn't doing me any favours. It was time for a change!
+Hey, I'm [Andy](https://andymoore.dev).
+
+I had been exploring our forestry roads in a track-ready JCW Mini, and the 4″ (102 mm) of clearance wasn't doing me any favours. It was time for a change!
 
 I am a life-long fan of Jeeps, and I love the cockpit on the new Grenadiers. I considered both for a long time. My short-list also included a Jimny and a 4Runner. Each of these was quite capable, but expensive once outfitted. I also live downtown, park in garages, and am not allowed to work on my own vehicle at home. Instead of going big, I started searching for something *small*.
 
