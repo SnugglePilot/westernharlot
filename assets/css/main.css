@@ -38,7 +38,26 @@ a:hover { color: #ff2d88; }
 .shop:hover { background: #ff2d88; color: #0a0a0c; }
 
 /* field log */
-.log-body p { font-size: 16px; line-height: 1.6; color: #d6d4cf; margin: 0 0 12px; }
+.log-body p { font-size: 16px; line-height: 1.6; color: #f4f2ee; margin: 0 0 12px; }
+
+/* full-bleed log captions sit directly on the photo: a tight dark outline
+   (plus a soft halo) keeps them legible without darkening the image */
+.log-caption, .log-caption * {
+  text-shadow:
+    -1px -1px 0 #0a0a0c, 0 -1px 0 #0a0a0c, 1px -1px 0 #0a0a0c,
+    -1px  0   0 #0a0a0c,                    1px  0   0 #0a0a0c,
+    -1px  1px 0 #0a0a0c, 0  1px 0 #0a0a0c, 1px  1px 0 #0a0a0c,
+    0 0 8px rgba(10,10,12,.6);
+}
+/* the small pink date line gets a soft glow: a hard outline swamps 12px glyphs */
+.log-caption > div:first-child {
+  text-shadow: 0 0 2px #0a0a0c, 0 0 4px #0a0a0c, 0 0 8px rgba(10,10,12,.8);
+}
+.log-caption h3 {
+  -webkit-text-stroke: 3px #0a0a0c;
+  paint-order: stroke fill;
+  text-shadow: 0 0 10px rgba(10,10,12,.6);
+}
 .log-body p:last-child { margin-bottom: 0; }
 .log-body-split p { font-size: 16px; line-height: 1.65; color: #c9c7c2; margin: 0 0 12px; }
 .log-body-split p:last-child { margin-bottom: 0; }
