@@ -1,7 +1,7 @@
 title: The Western Harlot
 description: A 2024 Subaru Crosstrek Wilderness built for Cascadia's forest service roads.
-url: "https://snugglepilot.github.io"
-baseurl: "/westernharlot"
+url: "https://westernharlot.com"
+baseurl: ""
 
 collections:
   upgrades:

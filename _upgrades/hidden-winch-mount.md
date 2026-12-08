@@ -11,4 +11,4 @@ link: "#"
 order: 10
 ---
 
-Tucks the winch behind the factory bumper — preserving approach angle, airflow, crash structure, and the stock look with no heavy bull bar hanging off the nose. Doesn’t disable the active grille shutters.
+Tucks the winch behind the factory bumper — preserving stock approach angle, airflow, crash structure, and the stock look with no heavy bull bar hanging off the nose. Doesn’t disable the active grille shutters.
