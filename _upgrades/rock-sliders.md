@@ -7,7 +7,7 @@ weight: "+80 lb"
 specs:
   - "Frame-tied"
   - "Jack-rated"
-link: "#"
+link: "https://rallitek.com/products/rock-sliders-fits-2024-2026-subaru-crosstrek-wilderness"
 order: 6
 ---
 

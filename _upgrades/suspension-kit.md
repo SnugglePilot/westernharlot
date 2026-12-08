@@ -7,7 +7,7 @@ weight: "+15 lb"
 specs:
   - "+2″ (51 mm) lift"
   - "Matched dampers"
-link: "#"
+link: "https://www.ironman4x4.com/products/2-ats-suspension-lift-kit-subaru-crosstrek-2018-sub011kg"
 order: 2
 ---
 

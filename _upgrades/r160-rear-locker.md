@@ -7,7 +7,7 @@ specs:
   - "Always-on"
   - "Mechanical"
   - "Works w/ X-Mode"
-link: "#"
+link: "https://rallitek.com/products/torq-r160-rear-locker-fits-2024-subaru-crosstrek-wilderness"
 order: 1
 ---
 

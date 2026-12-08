@@ -6,7 +6,7 @@ part: "RTEK-100558"
 specs:
   - "OEM rubber bushings"
   - "Lighter"
-link: "#"
+link: "https://rallitek.com/products/front-lower-control-arm-kit-fits-2024-2026-subaru-crosstrek-wilderness"
 order: 4
 ---
 

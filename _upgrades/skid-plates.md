@@ -7,7 +7,7 @@ weight: "+35 lb"
 specs:
   - "3/16″ (4.8 mm) aluminum"
   - "−0.5″ (−13 mm) clearance"
-link: "#"
+link: "https://get-primitive.com/products/skid-plate-package-2024-crosstrek-wilderness-edition"
 order: 5
 ---
 

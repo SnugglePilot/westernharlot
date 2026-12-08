@@ -7,7 +7,7 @@ weight: "+35 lb"
 specs:
   - "Stock look"
   - "Keeps grille shutters"
-link: "#"
+link: "https://rallitek.com/products/hidden-winch-mount-fits-2024-2026-subaru-crosstrek-wilderness"
 order: 10
 ---
 

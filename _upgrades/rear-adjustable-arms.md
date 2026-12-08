@@ -6,7 +6,7 @@ part: "RTEK-100475"
 specs:
   - "Alignment back in spec"
   - "Rock-rated"
-link: "#"
+link: "https://rallitek.com/products/heavy-duty-rear-adjustable-arms-package-fits-2024-2026-subaru-crosstrek-wilderness"
 order: 3
 ---
 

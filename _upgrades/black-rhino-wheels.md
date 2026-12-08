@@ -7,7 +7,7 @@ specs:
   - "2700 lb rated"
   - "+40mm stance"
   - "17\" for airdown"
-link: "#"
+link: "https://www.blackrhinowheels.com/black-rhino-hard-alloys-overland"
 order: 8
 ---
 

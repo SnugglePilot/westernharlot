@@ -7,7 +7,7 @@ weight: "+40 lb"
 specs:
   - "−2″ (51 mm) height"
   - "MaxTrax mount"
-link: "#"
+link: "https://www.nashfabco.com/product-page/2024-subaru-crosstrek-roof-rack"
 order: 11
 ---
 

@@ -7,7 +7,7 @@ specs:
   - "MaxTrax MkII x2"
   - "Water can"
   - "Dashcam"
-link: "#"
+link: "https://maxtrax.com.au/products/maxtrax-mkii-black"
 order: 13
 ---
 

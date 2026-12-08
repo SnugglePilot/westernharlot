@@ -7,7 +7,7 @@ weight: "+25 lb"
 specs:
   - "5,500 lb"
   - "Hidden"
-link: "#"
+link: "https://www.warn.com/products/axon-55-s-winch-plow-mode-110250"
 order: 9
 ---
 

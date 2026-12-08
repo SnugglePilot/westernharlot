@@ -6,7 +6,7 @@ part: "NX-1700HAK"
 specs:
   - "Registered"
   - "Fender-mount antenna"
-link: "#"
+link: "https://www.kenwood.com/usa/com/lmr/nx-1700h_1800h/"
 order: 12
 ---
 

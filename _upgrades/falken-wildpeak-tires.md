@@ -7,7 +7,7 @@ weight: "+34 lb"
 specs:
   - "3PMSF"
   - "+0.5″ (13 mm) lift"
-link: "#"
+link: "https://www.falkentire.com/wildpeak/at4w"
 order: 7
 ---
 
