@@ -3,8 +3,6 @@ title: "Wildpeak A/T4W 225/65/17"
 brand: "Falken"
 category: "Wheels & Tires"
 part: "28.5″ (724 mm) · x5"
-price: "$1,325"
-install: "$265 each"
 weight: "+34 lb"
 specs:
   - "3PMSF"

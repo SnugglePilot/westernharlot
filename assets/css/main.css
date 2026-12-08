@@ -33,9 +33,7 @@ a:hover { color: #ff2d88; }
 .card-why p:last-child { margin-bottom: 0; }
 .card-specs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; margin-bottom: 16px; }
 .card-spec { font-family: 'Space Mono', monospace; font-size: 11px; letter-spacing: .06em; color: #c9c7c2; border: 1px solid #26262c; padding: 5px 9px; }
-.card-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid #1e1e24; padding-top: 14px; }
-.card-price { font-weight: 700; font-size: 18px; }
-.card-install { font-family: 'Space Mono', monospace; font-size: 11px; color: #8a8a92; }
+.card-foot { display: flex; justify-content: flex-end; align-items: center; border-top: 1px solid #1e1e24; padding-top: 14px; }
 .shop { font-family: 'Space Mono', monospace; font-size: 12px; font-weight: 700; letter-spacing: .1em; color: #ff2d88; border: 1px solid #ff2d88; padding: 9px 15px; text-transform: uppercase; }
 .shop:hover { background: #ff2d88; color: #0a0a0c; }
 

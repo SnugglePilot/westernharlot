@@ -3,8 +3,6 @@ title: "Hidden Winch Mount"
 brand: "RalliTEK"
 category: "Recovery"
 part: "RTEK-100599"
-price: "$1,050"
-install: "+ $435 install"
 weight: "+35 lb"
 specs:
   - "Stock look"

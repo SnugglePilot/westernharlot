@@ -3,8 +3,6 @@ title: "HD Front Lower Control Arms"
 brand: "RalliTEK"
 category: "Suspension"
 part: "RTEK-100558"
-price: "$925"
-install: "+ $310 install"
 specs:
   - "OEM rubber bushings"
   - "Lighter"

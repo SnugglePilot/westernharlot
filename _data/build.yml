@@ -5,7 +5,7 @@ figure:
   alt: Crosstrek on a foggy rocky hillside
   caption: FIG.01 — CASCADE FSR
   stats:
-    - label: CAR
-      value: ~$38K
-    - label: UPGRADES
-      value: ~$20K
+    - label: STOCK
+      value: 9.3″ clearance
+    - label: BUILT
+      value: 11.3″ clearance

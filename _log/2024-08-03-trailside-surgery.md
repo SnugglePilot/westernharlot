@@ -8,4 +8,3 @@ style: split
 position: "center 30%"
 ---
 
-Condo rules say no wrenching at home — so the driveway is a trailhead now. Jack stands, a rattle gun, and a “NO OFF-ROADING” sign for moral support. Self-recovery starts with knowing your own car.

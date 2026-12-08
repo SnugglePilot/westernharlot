@@ -3,8 +3,6 @@ title: "Overland 17x8 Wheels +35mm"
 brand: "Black Rhino"
 category: "Wheels & Tires"
 part: "1780VRL... · x5"
-price: "$1,550"
-install: "$310 each"
 specs:
   - "2700 lb rated"
   - "+40mm stance"

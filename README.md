@@ -12,7 +12,7 @@ Built with Jekyll, which GitHub Pages runs automatically on every push to `main`
 | Field log posts | `_log/` — one markdown file per post |
 | Intro ("The Build") text | `content/build.md` |
 | Hero headline, tagline & stats bar | `_data/hero.yml` |
-| Build-section figure & price card | `_data/build.yml` |
+| Build-section figure & stats | `_data/build.yml` |
 | Nav, footer, section headings | `_data/site.yml` |
 | Images | `assets/` |
 | Page structure / design | `index.html`, `_layouts/default.html`, `assets/css/main.css` |
@@ -29,8 +29,6 @@ title: "Part Name"
 brand: "Brand"
 category: "Suspension"        # new categories appear as filters automatically
 part: "PART-123"
-price: "$1,000"
-install: "+ $300 install"
 weight: "+10 lb"              # optional — shown as a spec chip
 specs:
   - "Chip one"

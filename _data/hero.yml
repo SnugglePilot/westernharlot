@@ -13,8 +13,8 @@ stats:
     suffix: in · 287mm
     accent: true
   - label: Upgrades
-    value: "$20"
-    suffix: k CAD
+    value: "13"
+    suffix: " parts"
   - label: Added weight
     value: "+380"
     suffix: lb
